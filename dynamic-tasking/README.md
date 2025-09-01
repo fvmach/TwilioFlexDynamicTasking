@@ -305,7 +305,7 @@ Returns:
 
 ---
 
-## Tech stack
+## Tech  stack
 
 * **Flex UI 2.x** (plugin, React)
 * **Twilio Conversations** (list/details)
